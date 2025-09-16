@@ -1,0 +1,41 @@
+# Proyecto CRUD de Productos
+
+Este proyecto es un ejemplo de un CRUD de productos con **backend en Spring Boot** y **frontend en Angular**, con autenticación básica.
+
+---
+
+## Requisitos
+
+- **Java 17** o superior
+- **Maven**
+- **Node.js 18+** y **npm**
+- **Angular CLI 16+**
+- Navegador moderno (Chrome, Edge, Firefox)
+
+---
+
+## Backend (Spring Boot)
+
+### 1. Configuración
+
+- Clona el repositorio y abre la carpeta del backend.
+- Asegúrate de que el puerto en `application.properties` coincida con el frontend (por defecto `8080`):
+
+```properties
+server.port=8080
+spring.datasource.url=jdbc:h2:mem:testdb
+spring.datasource.driverClassName=org.h2.Driver
+spring.datasource.username=sa
+spring.datasource.password=
+spring.h2.console.enabled=true
+
+
+
+## Para probar el proyecto se usan estas credenciales##
+user: admin
+pass: 1234
+
+##Para la ejecutar el backend##
+mvn clean install
+mvn spring-boot:run
+
